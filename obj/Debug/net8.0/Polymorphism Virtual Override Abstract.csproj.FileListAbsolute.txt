@@ -1,0 +1,14 @@
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Polymorphism Virtual Override Abstract.exe
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Polymorphism Virtual Override Abstract.deps.json
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Polymorphism Virtual Override Abstract.runtimeconfig.json
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Polymorphism Virtual Override Abstract.dll
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\bin\Debug\net8.0\Polymorphism Virtual Override Abstract.pdb
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.AssemblyInfoInputs.cache
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.AssemblyInfo.cs
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.csproj.CoreCompileInputs.cache
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.dll
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\refint\Polymorphism Virtual Override Abstract.dll
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.pdb
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\Polymorphism Virtual Override Abstract.genruntimeconfig.cache
+C:\Users\Xanim\Desktop\Polymorphism Virtual Override Abstract\obj\Debug\net8.0\ref\Polymorphism Virtual Override Abstract.dll
